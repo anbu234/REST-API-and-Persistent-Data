@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Software Engineering Intern",
+    "company": "Northstar Labs",
+    "location": "Seattle, WA",
+    "employmentType": "hybrid",
+    "status": "applied",
+    "startDate": "2027-06-01",
+    "endDate": "2027-08-27",
+    "description": "Build internal developer tools with the platform team.",
+    "applicationUrl": "https://example.com/jobs/northstar-swe-intern"
+  },
+  {
+    "title": "Data Analytics Intern",
+    "company": "Brightfield Health",
+    "location": "Remote",
+    "employmentType": "remote",
+    "status": "interviewing",
+    "startDate": "2027-05-17",
+    "endDate": "2027-08-20",
+    "description": "Help analyze product and operations data.",
+    "applicationUrl": "https://example.com/jobs/brightfield-data-intern"
+  },
+  {
+    "title": "Product Design Intern",
+    "company": "Maple & Finch",
+    "location": "New York, NY",
+    "employmentType": "onsite",
+    "status": "saved",
+    "startDate": null,
+    "endDate": null,
+    "description": "Support research, prototyping, and design system work.",
+    "applicationUrl": null
+  },
+  {
+    "title": "Backend Engineering Intern",
+    "company": "Orbit Commerce",
+    "location": "Austin, TX",
+    "employmentType": "hybrid",
+    "status": "offered",
+    "startDate": "2027-06-07",
+    "endDate": "2027-08-13",
+    "description": "Contribute to APIs and services for the commerce platform.",
+    "applicationUrl": "https://example.com/jobs/orbit-backend-intern"
+  },
+  {
+    "title": "Security Research Intern",
+    "company": "Cedar Ridge Software",
+    "location": "Boston, MA",
+    "employmentType": "onsite",
+    "status": "rejected",
+    "startDate": null,
+    "endDate": null,
+    "description": "Assist with defensive security reviews and documentation.",
+    "applicationUrl": "https://example.com/jobs/cedar-security-intern"
+  }
+]
